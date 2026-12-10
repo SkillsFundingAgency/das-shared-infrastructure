@@ -951,6 +951,9 @@
               },
               "nonASETier": {
                   "value": "[parameters('backEndAppServicePlanSku').tier]"
+              },
+              "perSiteScaling": {
+                  "value": true
               }
           }
       }
